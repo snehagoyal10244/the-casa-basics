@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Casa Basics — Home Essentials for Modern Living</title>
+  <meta name="description" content="The Casa Basics — Beautiful, smart home essentials designed for modern homemakers. Shop cookware, storage, dinnerware, kitchen tools and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====== LOADER ====== -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-icon"><i class="fas fa-home"></i></div>
+      <span>The Casa Basics</span>
+    </div>
+  </div>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">The Casa <span>Basics</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#innovation">Smart Kitchen</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+        <button class="wishlist-btn" aria-label="Wishlist"><i class="fas fa-heart"></i><span class="wishlist-count" id="wishlistCount">0</span></button>
+        <button class="cart-btn" id="cartBtn" aria-label="Shopping cart"><i class="fas fa-shopping-bag"></i><span class="cart-count" id="cartCount">0</span></button>
+        <button class="hamburger" id="hamburger" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== CART SIDEBAR ====== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your cart is empty</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total:</span><span id="cartTotal">$0.00</span></div>
+      <button class="btn btn-primary btn-full">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ====== HERO SECTION ====== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+      <div class="shape shape-5"></div>
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="hero-badge"><i class="fas fa-star"></i> Premium Home Essentials</p>
+        <h1>Make Your Kitchen <span class="highlight">Beautiful</span> &amp; <span class="highlight">Smart</span></h1>
+        <p class="hero-sub">Essentials designed for modern homes. Elevate your everyday cooking with elegance and functionality.</p>
+        <div class="hero-buttons">
+          <a href="#products" class="btn btn-primary btn-glow">Shop Now <i class="fas fa-arrow-right"></i></a>
+          <a href="#categories" class="btn btn-outline">Explore Categories</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12K+</strong><span>Happy Customers</span></div>
+          <div class="stat"><strong>200+</strong><span>Products</span></div>
+          <div class="stat"><strong>4.9</strong><span>Average Rating</span></div>
+        </div>
+      </div>
+      <div class="hero-slider-wrap">
+        <div class="hero-slider" id="heroSlider">
+          <div class="hero-slide active">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=700&fit=crop" alt="Beautiful pink kitchen cookware set" />
+          </div>
+          <div class="hero-slide">
+            <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=600&h=700&fit=crop" alt="Modern elegant kitchen interior" />
+          </div>
+          <div class="hero-slide">
+            <img src="https://images.unsplash.com/photo-1583845112203-29329902332e?w=600&h=700&fit=crop" alt="Stylish dinnerware on a table" />
+          </div>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CATEGORIES SECTION ====== -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Browse Our Collection</p>
+        <h2>Kitchen <span class="highlight">Categories</span></h2>
+        <p class="section-desc">Everything you need to create the kitchen of your dreams.</p>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card reveal" data-category="cookware">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1584990347449-a6526a7abd8e?w=400&h=400&fit=crop" alt="Cookware" /><div class="category-overlay"></div></div>
+          <h3>Cookware</h3>
+          <a href="#products" class="btn btn-small" data-filter="cookware">Explore <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="category-card reveal" data-category="storage">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1631125915902-d8abe9225ff2?w=400&h=400&fit=crop" alt="Storage Containers" /><div class="category-overlay"></div></div>
+          <h3>Storage &amp; Containers</h3>
+          <a href="#products" class="btn btn-small" data-filter="storage">Explore <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="category-card reveal" data-category="dinnerware">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1603199506016-5d54ebfb0053?w=400&h=400&fit=crop" alt="Dinnerware" /><div class="category-overlay"></div></div>
+          <h3>Dinnerware</h3>
+          <a href="#products" class="btn btn-small" data-filter="dinnerware">Explore <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="category-card reveal" data-category="tools">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?w=400&h=400&fit=crop" alt="Kitchen Tools" /><div class="category-overlay"></div></div>
+          <h3>Kitchen Tools</h3>
+          <a href="#products" class="btn btn-small" data-filter="tools">Explore <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="category-card reveal" data-category="appliances">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1585237672814-8922cbc27cb7?w=400&h=400&fit=crop" alt="Appliances" /><div class="category-overlay"></div></div>
+          <h3>Appliances</h3>
+          <a href="#products" class="btn btn-small" data-filter="appliances">Explore <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="category-card reveal" data-category="cleaning">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?w=400&h=400&fit=crop" alt="Cleaning Essentials" /><div class="category-overlay"></div></div>
+          <h3>Cleaning Essentials</h3>
+          <a href="#products" class="btn btn-small" data-filter="cleaning">Explore <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="category-card reveal" data-category="organizers">
+          <div class="category-img"><img src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=400&h=400&fit=crop" alt="Organizers" /><div class="category-overlay"></div></div>
+          <h3>Organizers</h3>
+          <a href="#products" class="btn btn-small" data-filter="organizers">Explore <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PRODUCTS SECTION ====== -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Our Best Picks</p>
+        <h2>Featured <span class="highlight">Products</span></h2>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters reveal">
+        <div class="filter-group">
+          <label>Category:</label>
+          <select id="categoryFilter">
+            <option value="all">All</option>
+            <option value="cookware">Cookware</option>
+            <option value="storage">Storage</option>
+            <option value="dinnerware">Dinnerware</option>
+            <option value="tools">Kitchen Tools</option>
+            <option value="appliances">Appliances</option>
+            <option value="cleaning">Cleaning</option>
+            <option value="organizers">Organizers</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Price:</label>
+          <select id="priceFilter">
+            <option value="all">All</option>
+            <option value="0-25">Under $25</option>
+            <option value="25-50">$25 – $50</option>
+            <option value="50-100">$50 – $100</option>
+            <option value="100-999">$100+</option>
+          </select>
+        </div>
+        <div class="filter-group filter-pills">
+          <button class="pill active" data-tag="all">All</button>
+          <button class="pill" data-tag="bestseller">Best Seller</button>
+          <button class="pill" data-tag="new">New Arrival</button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== INNOVATION SECTION ====== -->
+  <section class="innovation" id="innovation">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Next-Gen Kitchen</p>
+        <h2>Smart Kitchen <span class="highlight">Innovations</span></h2>
+        <p class="section-desc">Experience the future of cooking with cutting-edge kitchen technology.</p>
+      </div>
+      <div class="innovations-grid">
+        <div class="innovation-card reveal">
+          <div class="innovation-icon"><i class="fas fa-box"></i></div>
+          <h3>Smart Storage Containers</h3>
+          <p>Airtight containers with freshness indicators that tell you exactly when food needs attention.</p>
+          <a href="#" class="btn btn-small">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="innovation-card reveal">
+          <div class="innovation-icon"><i class="fas fa-utensils"></i></div>
+          <h3>Auto Stirrer</h3>
+          <p>Hands-free stirring device that adjusts speed automatically for the perfect consistency every time.</p>
+          <a href="#" class="btn btn-small">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="innovation-card reveal">
+          <div class="innovation-icon"><i class="fas fa-flask"></i></div>
+          <h3>Digital Measuring Cup</h3>
+          <p>LCD display with precise measurements in cups, ounces, and millilitres — no guesswork needed.</p>
+          <a href="#" class="btn btn-small">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="innovation-card reveal">
+          <div class="innovation-icon"><i class="fas fa-blender"></i></div>
+          <h3>Multifunctional Chopper</h3>
+          <p>Dice, slice, chop, and julienne with one compact device. 6 blades, infinite possibilities.</p>
+          <a href="#" class="btn btn-small">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="innovation-card reveal">
+          <div class="innovation-icon"><i class="fas fa-fire"></i></div>
+          <h3>Oil-Free Air Fryer</h3>
+          <p>Crispy, delicious food with zero oil. Rapid air circulation technology for guilt-free indulgence.</p>
+          <a href="#" class="btn btn-small">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== BOLD / EMPOWERMENT SECTION ====== -->
+  <section class="empowerment" id="empowerment">
+    <div class="container">
+      <div class="empower-row reveal">
+        <div class="empower-img">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&h=500&fit=crop" alt="Strong woman in modern kitchen" />
+        </div>
+        <div class="empower-text">
+          <h2>Built for <span class="highlight">Strong Women</span></h2>
+          <p>Our products are crafted for homemakers who lead, inspire, and transform their kitchens into empires of warmth and creativity.</p>
+        </div>
+      </div>
+      <div class="empower-row reverse reveal">
+        <div class="empower-img">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=500&fit=crop" alt="Smart modern kitchen" />
+        </div>
+        <div class="empower-text">
+          <h2>Smart Kitchen, <span class="highlight">Smart Life</span></h2>
+          <p>Upgrade your daily routine with intelligent kitchen solutions that save time, reduce effort, and elevate every meal.</p>
+        </div>
+      </div>
+      <div class="empower-row reveal">
+        <div class="empower-img">
+          <img src="https://images.unsplash.com/photo-1556909114-44e3e70034e2?w=600&h=500&fit=crop" alt="Elegant kitchen corner" />
+        </div>
+        <div class="empower-text">
+          <h2>Elegance in <span class="highlight">Every Corner</span></h2>
+          <p>From countertop to cabinet, every Casa product adds beauty, order, and a touch of luxury to your home.</p>
+        </div>
+      </div>
+      <div class="empower-banner reveal">
+        <h2>Empowering <span class="highlight">Modern Homemakers</span></h2>
+        <p>Join thousands of women who chose Casa Basics to reimagine their kitchens.</p>
+        <a href="#products" class="btn btn-primary btn-glow">Start Shopping</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TESTIMONIALS SECTION ====== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">What Customers Say</p>
+        <h2>Loved by <span class="highlight">Thousands</span></h2>
+      </div>
+      <div class="testimonial-slider reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"The cookware set transformed my kitchen! Beautiful pink finish and amazing non-stick quality. I'm in love."</p>
+            <div class="testimonial-author"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya Sharma" /><div><strong>Priya Sharma</strong><span>Home Chef</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"Casa Basics organizers turned my chaotic pantry into a Pinterest-worthy dream. Highly recommend!"</p>
+            <div class="testimonial-author"><img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Ananya Verma" /><div><strong>Ananya Verma</strong><span>Interior Enthusiast</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+            <p>"The air fryer is a game-changer. My family loves the crispy food and I love that it's oil-free!"</p>
+            <div class="testimonial-author"><img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Meera Patel" /><div><strong>Meera Patel</strong><span>Working Mom</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"Every piece from Casa Basics feels premium. The dinnerware set is elegant and the packaging was beautiful."</p>
+            <div class="testimonial-author"><img src="https://randomuser.me/api/portraits/women/21.jpg" alt="Riya Kapoor" /><div><strong>Riya Kapoor</strong><span>Food Blogger</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"Smart storage containers are brilliant! They keep everything fresh so much longer. Best purchase this year."</p>
+            <div class="testimonial-author"><img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Kavya Nair" /><div><strong>Kavya Nair</strong><span>Fitness Coach</span></div></div>
+          </div>
+        </div>
+        <div class="testimonial-nav">
+          <button id="testPrev"><i class="fas fa-chevron-left"></i></button>
+          <button id="testNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== NEWSLETTER SECTION ====== -->
+  <section class="newsletter" id="newsletter">
+    <div class="container">
+      <div class="newsletter-inner reveal">
+        <h2>Join <span class="highlight">The Casa Family</span></h2>
+        <p>Subscribe for exclusive offers, new arrivals, and kitchen inspiration delivered to your inbox.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn-primary btn-glow">Subscribe <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-logo">The Casa <span>Basics</span></h3>
+          <p>Making everyday living beautiful, smart, and effortless. Home essentials curated for the modern homemaker.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Shop Categories</h4>
+          <ul>
+            <li><a href="#">Cookware</a></li>
+            <li><a href="#">Storage &amp; Containers</a></li>
+            <li><a href="#">Dinnerware</a></li>
+            <li><a href="#">Kitchen Tools</a></li>
+            <li><a href="#">Appliances</a></li>
+            <li><a href="#">Cleaning Essentials</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About Us</h4>
+          <ul>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="contact-info">
+            <li><i class="fas fa-map-marker-alt"></i> 42 Casa Street, Mumbai, India</li>
+            <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+            <li><i class="fas fa-envelope"></i> hello@casabasics.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 The Casa Basics. All rights reserved. Designed with <i class="fas fa-heart"></i></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== BACK TO TOP ====== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
