@@ -346,5 +346,21 @@ const revealObserver = new IntersectionObserver((entries) => {
 
 revealElements.forEach(el => revealObserver.observe(el));
 
+// ===== CHATBOT WIDGET =====
+const chatbotToggle = $('#chatbotToggle');
+const chatbotWindow = $('#chatbotWindow');
+const chatbotClose = $('#chatbotClose');
+
+chatbotToggle.addEventListener('click', () => {
+  chatbotWindow.classList.toggle('active');
+  const isOpen = chatbotWindow.classList.contains('active');
+  chatbotToggle.innerHTML = isOpen ? '<i class="fas fa-times"></i>' : '<i class="fas fa-comments"></i>';
+});
+
+chatbotClose.addEventListener('click', () => {
+  chatbotWindow.classList.remove('active');
+  chatbotToggle.innerHTML = '<i class="fas fa-comments"></i>';
+});
+
 // ===== INIT =====
 renderProducts();
